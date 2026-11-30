@@ -2,7 +2,7 @@
 
 API REST para controle de empréstimos da biblioteca do campus (Django + Django REST Framework + PostgreSQL + Docker).
 
-- **Aluno:** NOME COMPLETO
+- **Aluno:** Matheus Rebelo Moreira de Oliveira
 - **Matrícula:** 000000
 - **GitHub:** https://github.com/MatheusRbelo/biblioteca
 - **Docker Hub:** https://hub.docker.com/r/SEU_USUARIO/biblioteca-web
