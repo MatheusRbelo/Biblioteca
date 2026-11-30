@@ -1,44 +1,39 @@
-# Biblioteca - API REST
+# Biblioteca
 
-API REST para controle de empréstimos da biblioteca do campus (Django + Django REST Framework + PostgreSQL + Docker).
+API REST para controle de empréstimos da biblioteca do campus, feita com Django, Django REST Framework, PostgreSQL e Docker.
 
-- **Aluno:** Matheus Rebelo Moreira de Oliveira
-- **Matrícula:** 202512181
-- **GitHub:** https://github.com/MatheusRbelo/biblioteca
-- **Docker Hub:** https://hub.docker.com/r/SEU_USUARIO/biblioteca-web
+Aluno: Matheus Rebelo Moreira de Oliveira
+
+Matrícula: 202512181
+
+GitHub: https://github.com/MatheusRbelo/Biblioteca
+
+Docker Hub: https://hub.docker.com/r/matheusrbelo309/biblioteca-web
 
 ## Como rodar
 
-1. Clonar o repositório:
-   ```
-   git clone https://github.com/MatheusRbelo/biblioteca.git
-   cd biblioteca
-   ```
-2. Criar o `.env` a partir do exemplo (e trocar a chave e a senha):
-   ```
-   cp .env.example .env
-   ```
-   No PowerShell: `Copy-Item .env.example .env`
-3. Subir com o Docker Compose:
-   ```
-   docker compose up --build
-   ```
-4. A API fica em: http://localhost:8000/api/
+Clonar o repositório:
+
+    git clone https://github.com/MatheusRbelo/Biblioteca.git
+    cd Biblioteca
+
+Copiar o .env.example para .env e trocar a chave e a senha:
+
+    cp .env.example .env
+
+Subir com o Docker Compose:
+
+    docker compose up --build
+
+A API fica em http://localhost:8000/api/
 
 ## Rotas
 
-| Rota | Métodos |
-|---|---|
-| `/api/livros/` | GET, POST |
-| `/api/livros/<id>/` | GET, PUT, PATCH, DELETE |
-| `/api/leitores/` | GET, POST |
-| `/api/leitores/<id>/` | GET, PUT, PATCH, DELETE |
-| `/api/emprestimos/` | GET, POST (filtro: `?status=EMPRESTADO` ou `?status=DEVOLVIDO`) |
-| `/api/emprestimos/<id>/` | GET, PUT, PATCH, DELETE |
-| `/api/emprestimos/ativos/` | GET |
+- /api/livros/ e /api/livros/id/
+- /api/leitores/ e /api/leitores/id/
+- /api/emprestimos/ e /api/emprestimos/id/ (dá pra filtrar com ?status=EMPRESTADO ou ?status=DEVOLVIDO)
+- /api/emprestimos/ativos/ (lista os empréstimos em aberto)
 
-## Imagem no Docker Hub
+## Docker Hub
 
-```
-docker pull SEU_USUARIO/biblioteca-web:v1
-```
+    docker pull matheusrbelo309/biblioteca-web:v1
